@@ -28,6 +28,7 @@ Brief 2–3 sentence summary of what the dashboard covers, who it is for (hosts,
 * **Recommendations:** Add 1–2 practical actions based on your findings (such as pricing strategy or listing positioning).
 
 
-##Author:Abhishek kumar*
-**Tools used : Microsoft Power BI| Data Analytics | Data Visualization** 
+## Author:Abhishek kumar
+**Tools used:** Microsoft Power BI| Data Analytics | Data Visualization
+
 **Thank you for visiting my project!**
