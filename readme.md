@@ -6,6 +6,8 @@ This project focuses on analyzing Airbnb data in India using Microsoft Power BI.
 
 The dashboard helps explore property listings, pricing, availability and other important business metrics.
 
+![Dashboard](Dashboard_image.png)
+
 Tools & Technologies
 
 - Microsoft Power BI
